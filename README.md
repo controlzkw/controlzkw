@@ -43,4 +43,4 @@ Our client projects are in private repositories, so you will not see their code 
 - Website: [control-z-kw.com](https://control-z-kw.com)
 - WhatsApp: [+965 9000 6859](https://wa.me/96590006859)
 - Email: [hello@control-z-kw.com](mailto:hello@control-z-kw.com)
-- Office: Mody Mall, Salem Al Mubarak Street, Salmiya, by appointment
+- Office: Moudhi Mall, Salem Al Mubarak Street, Salmiya, by appointment
